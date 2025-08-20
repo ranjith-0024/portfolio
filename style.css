@@ -77,3 +77,58 @@ body{
     justify-content: space-evenly;
     background-color: var(--dark-bg);
 }
+
+.icon{
+    margin-left: 40%;
+    padding-top: 30px;
+}
+
+.item:hover{
+    box-shadow: 3px 3px 10px rgba(211,211,211,0.176);
+    transition: all 0.3s ease;
+    transform: scale(1.05);
+}
+.card:hover{
+    box-shadow: 3px 3px 10px rgba(211,211,211,0.176);
+    transition: all 0.3s ease;
+    transform: scale(1.05);
+}
+
+.cardsub{
+    background-color: var(--card-bg);
+    color: white;
+}
+
+.text{
+    color: var(--text-primary);
+}
+
+.Contact{
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+.footer{
+    padding: 10px;
+    width: 70%;
+    margin-left: auto;
+    margin-right: auto;
+    border-radius: 3%;
+    background-color: var(--card-bg);
+}
+
+.logo:hover{
+    box-shadow: 3px 3px 10px rgba(211, 211, 211, 0.176);
+    transition: all 0.3s ease;
+    transform: scale(1.05); 
+}
+
+.txt{
+    color: var(--text-secondary);
+}
+
+.cardd{
+        background-color: var(--card-bg);
+
+}
